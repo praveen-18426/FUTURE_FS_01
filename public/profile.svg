@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#e6f7ff" rx="20"/>
+  <g transform="translate(25,25)">
+    <circle cx="75" cy="50" r="35" fill="#cbeefd" stroke="#bfe8ff" stroke-width="4"/>
+    <rect x="10" y="95" width="130" height="50" rx="10" fill="#fff" stroke="#e6f7ff"/>
+    <text x="20" y="125" font-family="Arial" font-size="14" fill="#64748b">Your Photo</text>
+  </g>
+</svg>

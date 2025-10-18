@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect width="100%" height="100%" rx="20" fill="#83cd29"/>
+  <g transform="translate(40,40) scale(0.7)">
+    <path d="M0 64v-48l64-32 64 32v48L64 160 0 64z" fill="#3c873a"/>
+    <text x="50%" y="70%" font-size="48" font-family="Arial" font-weight="700" fill="#ffffff" text-anchor="middle">node</text>
+  </g>
+</svg>

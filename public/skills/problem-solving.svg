@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="100%" height="100%" rx="16" fill="#6EE7B7"/>
+  <g fill="#064E3B" font-family="Arial" font-weight="700" font-size="14">
+    <text x="50%" y="46%" text-anchor="middle">Problem</text>
+    <text x="50%" y="64%" text-anchor="middle">Solving</text>
+  </g>
+</svg>
